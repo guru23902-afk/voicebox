@@ -2,7 +2,6 @@
 
 > Local-first, open-source voice studio — TTS, voice cloning, dictation, dubbing, and agent speech, all running on your own machine.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![GPL-3.0 Binaries](https://img.shields.io/badge/Binaries-GPL--3.0-orange.svg)](legal/GPL-3.0.txt)
 [![GitHub Stars](https://img.shields.io/github/stars/guru23902-afk/voicebox?style=social)](https://github.com/guru23902-afk/voicebox)
 
@@ -138,19 +137,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full guide. Quick summary:
 
 ## License
 
-### Source code
-
-Voicebox's own source code is released under the **MIT License** — see the [LICENSE](LICENSE) file.
-
-### Distributed binaries
-
 The installers and server archives bundle several **GPL-3.0** components (pedalboard, espeak-ng, phonemizer-fork, pykakasi, piper_phonemize). Those binaries are therefore distributed under the **GNU General Public License v3**. The full GPL-3.0 text is in [`legal/GPL-3.0.txt`](legal/GPL-3.0.txt).
 
 The desktop app also ships `ffmpeg` and `ffprobe` as separate **LGPL** sidecar executables, built from source by `scripts/fetch_ffmpeg.py`.
-
-A complete list of every bundled third-party package, its version, and its licence is in `THIRD_PARTY_NOTICES.md` (generated at release time and included inside each installer). The exact source archives for all GPL-3.0 components are attached to each GitHub release as `gpl-sources-<version>.tar.gz`.
-
-For the full source offer see [`legal/SOURCE_OFFER.md`](legal/SOURCE_OFFER.md).
 
 ---
 
